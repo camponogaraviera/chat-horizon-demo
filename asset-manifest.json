@@ -1,0 +1,26 @@
+{
+  "files": {
+    "main.css": "/static/css/main.45b62e79.css",
+    "main.js": "/static/js/main.02835560.js",
+    "static/js/764.a43679c2.chunk.js": "/static/js/764.a43679c2.chunk.js",
+    "static/js/510.2d7f3617.chunk.js": "/static/js/510.2d7f3617.chunk.js",
+    "static/js/722.10df2e4d.chunk.js": "/static/js/722.10df2e4d.chunk.js",
+    "static/media/ort-wasm-simd-threaded.jsep.wasm": "/static/media/ort-wasm-simd-threaded.jsep.666d0398a1e13e9c0c1d.wasm",
+    "static/media/ort.bundle.min.mjs": "/static/media/ort.bundle.min.f08cf3762b88c28e1095.mjs",
+    "static/media/logo.png": "/static/media/logo.04c97ff2043ea11bebd4.png",
+    "static/media/new-project-icon-light.png": "/static/media/new-project-icon-light.64d8980aefa223dbf502.png",
+    "static/media/search-icon-light.png": "/static/media/search-icon-light.146f0b101c7be1ece171.png",
+    "static/media/new-project-icon.png": "/static/media/new-project-icon.5a446b5259872f4e1a3e.png",
+    "static/media/usa.png": "/static/media/usa.ae619d004741b8b1fd5b.png",
+    "static/media/search-icon.png": "/static/media/search-icon.89b828b5f944e6d54a5b.png",
+    "static/media/spain.png": "/static/media/spain.23ef4bd32aaf6af3baea.png",
+    "static/media/pen-light.png": "/static/media/pen-light.0774849b9e185e8ee0ea.png",
+    "static/media/brazil.png": "/static/media/brazil.a2b9e6962d7698be6152.png",
+    "static/media/earth.svg": "/static/media/earth.dbef5a6df334f2e530ff53373fa4eea9.svg",
+    "index.html": "/index.html"
+  },
+  "entrypoints": [
+    "static/css/main.45b62e79.css",
+    "static/js/main.02835560.js"
+  ]
+}
