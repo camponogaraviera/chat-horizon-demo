@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkclient||=[]).push([[68],{68(e,t,a){a.r(t);const s=new URL(a(45),a.b),i=new URL(a(686),a.b);a.d(t,["getLiteRtFiles",0,()=>({scriptUrl:s.href,wasmUrl:i.href})])},686(e,t,a){e.exports=a.p+"static/media/litertlm_wasm_internal.af05112ca6439978dd85.wasm"},45(e,t,a){e.exports=a.p+"static/media/litertlm_wasm_internal.853f5337d659b19ba8e2.js"}}]);

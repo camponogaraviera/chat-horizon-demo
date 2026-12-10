@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkclient||=[]).push([[88],{88(a,e,l){l.r(e);const s=new URL(l(176),l.b);l.d(e,["getWllamaFiles",0,()=>({default:s.href})])},176(a,e,l){a.exports=l.p+"static/media/wllama.b380ca7d8f2fb76e296d.wasm"}}]);
