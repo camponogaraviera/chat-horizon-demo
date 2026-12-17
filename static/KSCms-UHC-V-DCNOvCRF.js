@@ -1,0 +1,1 @@
+var e=`/static/KSCms-UHC-V-DaEePsjg.bcmap`;export{e as default};

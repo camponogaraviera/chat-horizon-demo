@@ -1,0 +1,1 @@
+var e=`/static/wllama-DBdA1zH0.wasm`,t=`/static/wllama-DfQuGly7.wasm`;const n=new URL(e,import.meta.url),r=()=>({default:n.href}),i=new URL(t,import.meta.url),a=()=>({wasm:i.href});export{a as getWllamaCompatFiles,r as getWllamaFiles};

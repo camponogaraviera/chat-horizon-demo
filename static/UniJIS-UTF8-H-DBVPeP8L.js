@@ -1,0 +1,1 @@
+var e=`/static/UniJIS-UTF8-H-CGusholx.bcmap`;export{e as default};

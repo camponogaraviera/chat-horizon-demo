@@ -1,0 +1,1 @@
+var e=`/static/UniJIS-UCS2-HW-H-BfJ3t__Z.bcmap`;export{e as default};

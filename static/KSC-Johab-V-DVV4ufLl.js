@@ -1,0 +1,1 @@
+var e=`/static/KSC-Johab-V-CWzqnmVV.bcmap`;export{e as default};

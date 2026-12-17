@@ -1,0 +1,1 @@
+var e=`/static/UniKS-UCS2-V-ahlksFWQ.bcmap`;export{e as default};
