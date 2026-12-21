@@ -1,0 +1,1 @@
+var e=class{};const t=()=>`none`;Object.assign(e.prototype,{addFilter:t,addHCMFilter:t,addAlphaFilter:t,addLuminosityFilter:t,addKnockoutFilter:t,addHighlightHCMFilter:t,addSelectionHCMFilter:t,addSelectionFilter:t,createSelectionStyle:()=>null,destroy:()=>{}});const n=()=>new URL(`/static/ocr/7.0.0-7.0.0-1.0.0/`,self.location.origin).href;export{n as ocrBase};

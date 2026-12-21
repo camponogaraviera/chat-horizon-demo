@@ -1,0 +1,1 @@
+const e=16777216;let t=1/0,n=0;const r=()=>{let t=performance.now(),n=new ArrayBuffer(e),r=new Uint8Array(n);for(let t=0;t<e;t+=4096)r[t]=1;let i=performance.now()-t;return n.transfer?.(0),i},i=()=>{let e=1/0;try{e=r()}catch{}t=Math.min(t,e),n=e>150&&!(e<t*8)?n+1:0,n>=3?self.postMessage({type:`memory-pressure`}):setTimeout(i,1e3)};i();

@@ -1,0 +1,1 @@
+var e=`/static/Katakana-DueN_6wN.bcmap`;export{e as default};

@@ -1,0 +1,20 @@
+{
+  "short_name": "Chat Horizon",
+  "name": "Chat Horizon",
+  "icons": [
+    {
+      "src": "icon-192.webp",
+      "sizes": "512x512",
+      "type": "image/webp"
+    },
+    {
+      "src": "icon-512.webp",
+      "sizes": "512x512",
+      "type": "image/webp"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#070912",
+  "background_color": "#070912"
+}

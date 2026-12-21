@@ -1,0 +1,1 @@
+var e=`/static/Roman-CGyUGrKi.bcmap`;export{e as default};

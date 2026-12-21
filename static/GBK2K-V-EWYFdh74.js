@@ -1,0 +1,1 @@
+var e=`/static/GBK2K-V-VEqjiYVJ.bcmap`;export{e as default};

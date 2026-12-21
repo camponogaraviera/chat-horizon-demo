@@ -1,0 +1,1 @@
+var e=`/static/Adobe-Japan1-2-WYxwCoVU.bcmap`;export{e as default};

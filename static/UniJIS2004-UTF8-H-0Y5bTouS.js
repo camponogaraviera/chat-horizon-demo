@@ -1,0 +1,1 @@
+var e=`/static/UniJIS2004-UTF8-H-BkOctZjn.bcmap`;export{e as default};

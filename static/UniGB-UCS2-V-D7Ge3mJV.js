@@ -1,0 +1,1 @@
+var e=`/static/UniGB-UCS2-V-COOBrDBb.bcmap`;export{e as default};
